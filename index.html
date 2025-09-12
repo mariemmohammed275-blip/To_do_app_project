@@ -1,12 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <link rel="stylesheet" href="/css/style.css">
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <script src="/js/index.js"></script>
-</body>
-</html>
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+    <!-- ===== Header ===== -->
+    <header>
+        <h2>To-Do List</h2>
+    </header>
+
+    <main>
+        <div class="todo-container">
+        <!-- Input & Add Button -->
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="Enter a new task...">
+            <button id="add-task">Add</button>
+        </div>
+
+        <!-- Filter Options -->
+        <div class="filter-section">
+            <select id="filter-tasks">
+            <option value="all">All</option>
+            <option value="completed">Completed</option>
+            <option value="uncompleted">Uncompleted</option>
+            </select>
+        </div>
+
+        <!-- Task List -->
+        <ul id="task-list"></ul>
+        </div>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>© 2025 To-Do App </p>
+    </footer>
+
+    <script src="js/index.js"></script>
+    </body>
+    </html>
